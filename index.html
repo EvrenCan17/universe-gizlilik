@@ -19,6 +19,7 @@ main{max-width:860px;margin:0 auto;padding:12px 16px 48px}
 section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 28px 22px;margin:22px 0;scroll-margin-top:72px}
 h1{font-size:24px;line-height:1.3} h2{font-size:18px;margin-top:28px;color:#fff;border-left:3px solid var(--acc);padding-left:10px}
 a{color:#8FB4FF} li{margin:6px 0} strong{color:#fff}
+.other{font-size:14px;color:var(--mut)}
 footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 32px}
 @media (max-width:600px){section{padding:4px 16px 16px}h1{font-size:20px}}
 </style>
@@ -28,7 +29,7 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 32px}
 <nav aria-label="Dil / Language"><a href="#tr" hreflang="tr">Türkçe</a><a href="#en" hreflang="en">English</a><a href="#de" hreflang="de">Deutsch</a><a href="#fr" hreflang="fr">Français</a><a href="#es" hreflang="es">Español</a><a href="#it" hreflang="it">Italiano</a><a href="#ru" hreflang="ru">Русский</a></nav>
 <main>
 <section id="tr" lang="tr"><h1>Universe Remote Desktop — Gizlilik Politikası</h1>
-<p>Son güncelleme: 1 Aralık 2026
+<p>Son güncelleme: 6 Aralık 2026
 Veri sorumlusu ve iletişim: Evren Can İNANMAZ (Saros Software), Türkiye — <a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a></p>
 <p>Universe Remote Desktop ("uygulama"), kendi telefonunuzdan kendi bilgisayarınızı kontrol etmenizi sağlar.
 Bu politika, uygulamanın hangi bilgileri nasıl işlediğini açıklar.</p>
@@ -39,47 +40,29 @@ Bu politika, uygulamanın hangi bilgileri nasıl işlediğini açıklar.</p>
 </ul>
 <h2>Uygulamanın cihazlarınız arasında işlediği bilgiler</h2>
 <ul>
-<li><strong>Ekran görüntüsü, bilgisayar sesi (yalnızca telefondan siz açtığınızda), fare ve klavye komutları, pano
-  içeriği ve aktardığınız dosyalar</strong>, yalnızca sizin
-  telefonunuz ile bilgisayarınız arasında, şifreli bağlantıyla (TLS) iletilir. Bu veriler bize gönderilmez.</li>
-<li>Ekranınızda sağlık, finans gibi hassas bilgiler görünebilir. Bu görüntüler yalnızca sizin PIN ile
-  başlattığınız bağlantıda, sizin telefonunuza iletilir; hiçbir yere kaydedilmez veya gönderilmez.</li>
-<li><strong>Güvenlik:</strong> Tüm bağlantılar TLS 1.2 veya üstüyle şifrelenir. Giriş, yalnızca bilgisayar ekranında görünen ve
-  her açılışta değişen 8 haneli PIN ile yapılır; hatalı denemeler sınırlandırılır. Her yeni bağlantıda bilgisayarda
-  bildirim gösterilir.</li>
-<li><strong>Bilgisayarınızda saklananlar:</strong> bağlanan cihazların adı (ör. "iPhone"), son bağlantı zamanı ve adresi
-  ile oturum anahtarlarının tek yönlü özetleri (hash). Bu bilgiler sadece bilgisayarınızda, ayar dosyasında
-  durur ve telefonda seçtiğiniz süre (en fazla 30 gün) bitince geçersiz olur. PIN dosyaya yazılmaz.</li>
+<li><strong>Ekran görüntüsü, bilgisayar sesi (yalnızca telefondan siz açtığınızda), fare ve klavye komutları, pano içeriği ve aktardığınız dosyalar</strong>, yalnızca sizin telefonunuz ile bilgisayarınız arasında, şifreli bağlantıyla (TLS) iletilir. Bu veriler bize gönderilmez.</li>
+<li>Ekranınızda sağlık, finans gibi hassas bilgiler görünebilir. Bu görüntüler yalnızca sizin PIN ile başlattığınız bağlantıda, sizin telefonunuza iletilir; hiçbir yere kaydedilmez veya gönderilmez.</li>
+<li><strong>Güvenlik:</strong> Tüm bağlantılar TLS 1.2 veya üstüyle şifrelenir. Giriş, yalnızca bilgisayar ekranında görünen ve her açılışta değişen 8 haneli PIN ile yapılır; hatalı denemeler sınırlandırılır. Her yeni bağlantıda bilgisayarda bildirim gösterilir.</li>
+<li><strong>Bilgisayarınızda saklananlar:</strong> bağlanan cihazların adı (ör. "iPhone"), son bağlantı zamanı ve adresi ile oturum anahtarlarının tek yönlü özetleri (hash). Bu bilgiler sadece bilgisayarınızda, ayar dosyasında durur ve telefonda seçtiğiniz süre (en fazla 30 gün) bitince geçersiz olur. PIN dosyaya yazılmaz.</li>
 <li><strong>Lisans ve deneme:</strong> Programın tam sürüm mü yoksa deneme mi olduğu Microsoft Store'dan okunur. Deneme başlangıcı ve son bilinen lisans durumu yalnızca bilgisayarınızda (ayar dosyası ve Windows kayıt defteri) imzalı olarak saklanır; bize gönderilmez.</li>
-<li><strong>Bilgisayarı uyandırma:</strong> Giriş yapmış telefonlara, bilgisayarı uyandırabilmeleri (Wake-on-LAN) için bilgisayarın
-  ağ kartı adresi (MAC) ve ev ağının yayın adresi verilir. Bu bilgi yalnızca sizin telefonunuzda saklanır.</li>
-<li><strong>Bağlantı adresleri:</strong> Giriş yapmış telefonlara, dışarıdayken de bağlanabilmeleri için bilgisayarın o an kullandığı
-  bağlantı adresleri (ev ağı, modem, IPv6 ve kuruluysa Tailscale adresi) verilir. Bu bilgi yalnızca sizin telefonunuzda saklanır.</li>
-<li><strong>Dil:</strong> Telefon arayüzü telefonunuzun dil ayarına göre açılır; dili değiştirirseniz seçiminiz telefonda
-  "dil" adlı bir tanımlama bilgisinde (çerez) saklanır. Bilgisayar penceresinin dili ayar dosyasında durur.</li>
-<li><strong>Simge alanı ve açılışta başlatma:</strong> Pencereyi kapattığınızda program varsayılan olarak saatin yanındaki simge
-  alanında çalışmaya devam eder ve telefonunuzdan bağlanılabilir kalır; tamamen kapatmak için simgeye sağ tıklayıp
-  "Çıkış"ı seçin. Bunu Ayarlar'dan kapatabilirsiniz. Windows açılınca başlatma isteğe bağlıdır ve varsayılan olarak kapalıdır.</li>
-<li><strong>Hata kaydı:</strong> Program beklenmedik şekilde kapanırsa nedeni yalnızca bilgisayarınızdaki bir hata kaydına yazılır;
-  hiçbir yere otomatik gönderilmez. Bize göndermek tamamen sizin tercihinizdir.</li>
-<li>Telefonunuzun tarayıcısında, ayarlarınızı hatırlamak için (görüntü kalitesi, mod, ekran klavyesi düzeni gibi)
-  yerel depolama kullanılır.</li>
+<li><strong>Bilgisayarı uyandırma:</strong> Giriş yapmış telefonlara, bilgisayarı uyandırabilmeleri (Wake-on-LAN) için bilgisayarın ağ kartı adresi (MAC) ve ev ağının yayın adresi verilir. Bu bilgi yalnızca sizin telefonunuzda saklanır.</li>
+<li><strong>Bağlantı adresleri:</strong> Giriş yapmış telefonlara, dışarıdayken de bağlanabilmeleri için bilgisayarın o an kullandığı bağlantı adresleri (ev ağı, modem, IPv6 ve kuruluysa Tailscale adresi) verilir. Bu bilgi yalnızca sizin telefonunuzda saklanır.</li>
+<li><strong>Dil:</strong> Telefon arayüzü telefonunuzun dil ayarına göre açılır; dili değiştirirseniz seçiminiz telefonda "dil" adlı bir tanımlama bilgisinde (çerez) saklanır. Bilgisayar penceresinin dili ayar dosyasında durur.</li>
+<li><strong>Simge alanı ve açılışta başlatma:</strong> Pencereyi kapattığınızda program varsayılan olarak saatin yanındaki simge alanında çalışmaya devam eder ve telefonunuzdan bağlanılabilir kalır; tamamen kapatmak için simgeye sağ tıklayıp "Çıkış"ı seçin. Bunu Ayarlar'dan kapatabilirsiniz. Windows açılınca başlatma isteğe bağlıdır ve varsayılan olarak kapalıdır.</li>
+<li><strong>Hata kaydı:</strong> Program beklenmedik şekilde kapanırsa nedeni yalnızca bilgisayarınızdaki bir hata kaydına yazılır; hiçbir yere otomatik gönderilmez. Bize göndermek tamamen sizin tercihinizdir.</li>
+<li>Telefonunuzun tarayıcısında, ayarlarınızı hatırlamak için (görüntü kalitesi, mod, ekran klavyesi düzeni gibi) yerel depolama kullanılır.</li>
 </ul>
 <h2>Üçüncü taraf hizmetler</h2>
 <ul>
-<li><strong>Üçüncü taraf sunucu yok:</strong> Program, telefonunuz ile bilgisayarınız arasındaki bağlantı için üçüncü taraf hiçbir aktarma,
-  tünel veya adres sorgulama (STUN) sunucusu kullanmaz; bağlantı doğrudan ev ağınız, modeminiz ya da IPv6 üzerinden kurulur.</li>
-<li><strong>Tailscale (isteğe bağlı):</strong> Bilgisayarınıza kendi hesabınızla Tailscale kurduysanız program, Tailscale adresini bağlantı
-  seçeneği olarak gösterir. Tailscale'i siz kurar ve yönetirsiniz; Tailscale'in kendi gizlilik politikası geçerlidir.
-  Program Tailscale'e hiçbir veri göndermez.</li>
+<li><strong>Üçüncü taraf sunucu yok:</strong> Program, telefonunuz ile bilgisayarınız arasındaki bağlantı için üçüncü taraf hiçbir aktarma, tünel veya adres sorgulama (STUN) sunucusu kullanmaz; bağlantı doğrudan ev ağınız, modeminiz ya da IPv6 üzerinden kurulur.</li>
+<li><strong>Tailscale (isteğe bağlı):</strong> Bilgisayarınıza kendi hesabınızla Tailscale kurduysanız program, Tailscale adresini bağlantı seçeneği olarak gösterir. Tailscale'i siz kurar ve yönetirsiniz; Tailscale'in kendi gizlilik politikası geçerlidir. Program Tailscale'e hiçbir veri göndermez.</li>
 <li><strong>Modem:</strong> Dışarıdan bağlantı için modeminizde UPnP ile geçici bir port (gerekirse IPv6 izni) açılır; program kapanınca kapatılır.</li>
 <li>Ses kaydedilmez, mikrofon kullanılmaz; sadece bilgisayarın hoparlöründen çıkan ses, siz açtığınız sürece telefona iletilir.</li>
 </ul>
 <h2>Verilerinizin kontrolü</h2>
 <ul>
 <li>Bağlı cihazları uygulamadan görebilir ve istediğinizi anında çıkarabilirsiniz.</li>
-<li>Microsoft Store sürümünü kaldırdığınızda bilgisayarınızdaki ayarları da silinir. Ücretsiz denemenin yeniden başlatılmasını
-  önleyen küçük, imzalı bir deneme kaydı Windows kayıt defterinde kalabilir; kişisel veri içermez.</li>
+<li>Microsoft Store sürümünü kaldırdığınızda bilgisayarınızdaki ayarları da silinir. Ücretsiz denemenin yeniden başlatılmasını önleyen küçük, imzalı bir deneme kaydı Windows kayıt defterinde kalabilir; kişisel veri içermez.</li>
 </ul>
 <h2>Çocuklar</h2>
 <p>Uygulama çocuklara yönelik değildir ve çocuklardan bilerek veri toplamaz.</p>
@@ -94,9 +77,10 @@ Bu politika, uygulamanın hangi bilgileri nasıl işlediğini açıklar.</p>
 <h2>Değişiklikler</h2>
 <p>Bu politika güncellenirse bu sayfada yayımlanır.</p>
 <hr>
-<p>Çeviriler bu sayfada, üstteki dil düğmeleriyle açılır. Çeviriler bilgi amaçlıdır; anlam farkı olursa Türkçe metin esastır.</p></section>
+<p>Çeviriler bu sayfada, üstteki dil düğmeleriyle açılır. Çeviriler bilgi amaçlıdır; anlam farkı olursa Türkçe metin esastır.</p>
+<p class="other"><a href="lisans.html#tr">Lisans sözleşmesi</a></p></section>
 <section id="en" lang="en"><h1>Universe Remote Desktop — Privacy Policy</h1>
-<p>Last updated: 1 December 2026
+<p>Last updated: 6 December 2026
 Data controller and contact: Evren Can İNANMAZ (Saros Software), Türkiye — <a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a></p>
 <p><em>This is a translation of the Turkish original. If there is a difference in meaning, the Turkish text prevails.</em></p>
 <p>Universe Remote Desktop ("the app") lets you control your own computer from your own phone. This policy explains what information the app processes and how.</p>
@@ -140,11 +124,12 @@ Data controller and contact: Evren Can İNANMAZ (Saros Software), Türkiye — <
 <h2>International transfer</h2>
 <p>The program does not transfer your data abroad or to any third-party server: the connection is made directly between your own devices. (Download and installation information handled by the Microsoft Store is Microsoft's responsibility, as described above.)</p>
 <h2>Your rights and data controller</h2>
-<p>Data controller: Evren Can İNANMAZ (Saros Software), Türkiye (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). To exercise your rights under Article 11 of the Turkish Personal Data Protection Law No. 6698 and, if you are in the European Union, under the General Data Protection Regulation (GDPR) (access, rectification, erasure, objection, etc.), write to this address. You control the data on your devices directly. You may also lodge a complaint with the Turkish Personal Data Protection Authority or the data protection authority of your country.</p>
+<p>Data controller: Evren Can İNANMAZ (Saros Software), Türkiye (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). To exercise your rights under Article 11 of the Turkish Personal Data Protection Law No. 6698 and, if you are in the European Union, under the General Data Protection Regulation (GDPR) (access, rectification, erasure, objection, etc.), write to this address. You control the data on your devices directly. You may also lodge a complaint with the Turkish Personal Data Protection Authority or the data protection authority of your country (in the United Kingdom, the Information Commissioner's Office, ICO). If you live in California: we do not sell or share your personal information.</p>
 <h2>Changes</h2>
-<p>If this policy is updated, the new version is published on this page.</p></section>
+<p>If this policy is updated, the new version is published on this page.</p>
+<p class="other"><a href="lisans.html#en">License agreement</a></p></section>
 <section id="de" lang="de"><h1>Universe Remote Desktop — Datenschutzrichtlinie</h1>
-<p>Zuletzt aktualisiert: 1. Dezember 2026
+<p>Zuletzt aktualisiert: 6. Dezember 2026
 Verantwortlicher und Kontakt: Evren Can İNANMAZ (Saros Software), Türkei — <a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a></p>
 <p><em>Dies ist eine Übersetzung des türkischen Originals. Bei Bedeutungsunterschieden ist der türkische Text maßgeblich.</em></p>
 <p>Universe Remote Desktop ("die App") ermöglicht es dir, deinen eigenen Computer von deinem eigenen Telefon aus zu steuern. Diese Richtlinie erklärt, welche Informationen die App wie verarbeitet.</p>
@@ -188,11 +173,12 @@ Verantwortlicher und Kontakt: Evren Can İNANMAZ (Saros Software), Türkei — <
 <h2>Übermittlung ins Ausland</h2>
 <p>Das Programm überträgt deine Daten weder ins Ausland noch an Server Dritter: Die Verbindung wird direkt zwischen deinen eigenen Geräten hergestellt. (Download- und Installationsdaten, die der Microsoft Store verarbeitet, liegen wie oben beschrieben in der Verantwortung von Microsoft.)</p>
 <h2>Deine Rechte und Verantwortlicher</h2>
-<p>Verantwortlicher: Evren Can İNANMAZ (Saros Software), Türkei (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). Um deine Rechte nach Artikel 11 des türkischen Datenschutzgesetzes Nr. 6698 und, wenn du dich in der Europäischen Union befindest, nach der Datenschutz-Grundverordnung (DSGVO) auszuüben (Auskunft, Berichtigung, Löschung, Widerspruch usw.), schreibe an diese Adresse. Die Daten auf deinen Geräten kontrollierst du direkt selbst. Du kannst dich außerdem bei der türkischen Datenschutzbehörde oder der Datenschutzaufsichtsbehörde deines Landes beschweren.</p>
+<p>Verantwortlicher: Evren Can İNANMAZ (Saros Software), Türkei (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). Um deine Rechte nach Artikel 11 des türkischen Datenschutzgesetzes Nr. 6698 und, wenn du dich in der Europäischen Union befindest, nach der Datenschutz-Grundverordnung (DSGVO) auszuüben (Auskunft, Berichtigung, Löschung, Widerspruch usw.), schreibe an diese Adresse. Die Daten auf deinen Geräten kontrollierst du direkt selbst. Du kannst dich außerdem bei der türkischen Datenschutzbehörde oder der Datenschutzaufsichtsbehörde deines Landes beschweren (in Deutschland die Datenschutzaufsichtsbehörde deines Bundeslandes, in Österreich die Datenschutzbehörde, in der Schweiz der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte, EDÖB).</p>
 <h2>Änderungen</h2>
-<p>Wird diese Richtlinie aktualisiert, wird die neue Fassung auf dieser Seite veröffentlicht.</p></section>
+<p>Wird diese Richtlinie aktualisiert, wird die neue Fassung auf dieser Seite veröffentlicht.</p>
+<p class="other"><a href="lisans.html#de">Lizenzvertrag</a></p></section>
 <section id="fr" lang="fr"><h1>Universe Remote Desktop — Politique de confidentialité</h1>
-<p>Dernière mise à jour : 1er décembre 2026
+<p>Dernière mise à jour : 6 décembre 2026
 Responsable du traitement et contact : Evren Can İNANMAZ (Saros Software), Turquie — <a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a></p>
 <p><em>Ceci est une traduction de l'original turc. En cas de différence de sens, le texte turc prévaut.</em></p>
 <p>Universe Remote Desktop (« l'application ») vous permet de contrôler votre propre ordinateur depuis votre propre téléphone. Cette politique explique quelles informations l'application traite et comment.</p>
@@ -236,11 +222,12 @@ Responsable du traitement et contact : Evren Can İNANMAZ (Saros Software), Turq
 <h2>Transfert international</h2>
 <p>Le programme ne transfère pas vos données à l'étranger ni vers un serveur tiers : la connexion est établie directement entre vos propres appareils. (Les informations de téléchargement et d'installation traitées par le Microsoft Store relèvent de la responsabilité de Microsoft, comme indiqué ci-dessus.)</p>
 <h2>Vos droits et responsable du traitement</h2>
-<p>Responsable du traitement : Evren Can İNANMAZ (Saros Software), Turquie (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). Pour exercer vos droits au titre de l'article 11 de la loi turque n° 6698 sur la protection des données personnelles et, si vous vous trouvez dans l'Union européenne, du Règlement général sur la protection des données (RGPD) (accès, rectification, effacement, opposition, etc.), écrivez à cette adresse. Vous contrôlez directement les données présentes sur vos appareils. Vous pouvez également introduire une réclamation auprès de l'Autorité turque de protection des données personnelles ou de l'autorité de protection des données de votre pays.</p>
+<p>Responsable du traitement : Evren Can İNANMAZ (Saros Software), Turquie (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). Pour exercer vos droits au titre de l'article 11 de la loi turque n° 6698 sur la protection des données personnelles et, si vous vous trouvez dans l'Union européenne, du Règlement général sur la protection des données (RGPD) (accès, rectification, effacement, opposition, etc.), écrivez à cette adresse. Vous contrôlez directement les données présentes sur vos appareils. Vous pouvez également introduire une réclamation auprès de l'Autorité turque de protection des données personnelles ou de l'autorité de protection des données de votre pays (en France, la Commission nationale de l'informatique et des libertés, CNIL ; en Belgique, l'Autorité de protection des données).</p>
 <h2>Modifications</h2>
-<p>Si cette politique est mise à jour, la nouvelle version est publiée sur cette page.</p></section>
+<p>Si cette politique est mise à jour, la nouvelle version est publiée sur cette page.</p>
+<p class="other"><a href="lisans.html#fr">Contrat de licence</a></p></section>
 <section id="es" lang="es"><h1>Universe Remote Desktop — Política de privacidad</h1>
-<p>Última actualización: 1 de diciembre de 2026
+<p>Última actualización: 6 de diciembre de 2026
 Responsable del tratamiento y contacto: Evren Can İNANMAZ (Saros Software), Turquía — <a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a></p>
 <p><em>Esta es una traducción del original en turco. Si hay una diferencia de significado, prevalece el texto turco.</em></p>
 <p>Universe Remote Desktop ("la aplicación") le permite controlar su propio ordenador desde su propio teléfono. Esta política explica qué información trata la aplicación y cómo.</p>
@@ -284,11 +271,12 @@ Responsable del tratamiento y contacto: Evren Can İNANMAZ (Saros Software), Tur
 <h2>Transferencia internacional</h2>
 <p>El programa no transfiere sus datos al extranjero ni a ningún servidor de terceros: la conexión se establece directamente entre sus propios dispositivos. (La información de descarga e instalación que gestiona Microsoft Store es responsabilidad de Microsoft, como se indica más arriba.)</p>
 <h2>Sus derechos y responsable del tratamiento</h2>
-<p>Responsable del tratamiento: Evren Can İNANMAZ (Saros Software), Turquía (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). Para ejercer sus derechos conforme al artículo 11 de la Ley turca n.º 6698 de Protección de Datos Personales y, si se encuentra en la Unión Europea, conforme al Reglamento General de Protección de Datos (RGPD) (acceso, rectificación, supresión, oposición, etc.), escriba a esta dirección. Usted controla directamente los datos de sus dispositivos. También puede presentar una reclamación ante la Autoridad turca de Protección de Datos Personales o la autoridad de protección de datos de su país.</p>
+<p>Responsable del tratamiento: Evren Can İNANMAZ (Saros Software), Turquía (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). Para ejercer sus derechos conforme al artículo 11 de la Ley turca n.º 6698 de Protección de Datos Personales y, si se encuentra en la Unión Europea, conforme al Reglamento General de Protección de Datos (RGPD) (acceso, rectificación, supresión, oposición, etc.), escriba a esta dirección. Usted controla directamente los datos de sus dispositivos. También puede presentar una reclamación ante la Autoridad turca de Protección de Datos Personales o la autoridad de protección de datos de su país (en España, la Agencia Española de Protección de Datos, AEPD).</p>
 <h2>Cambios</h2>
-<p>Si esta política se actualiza, la nueva versión se publica en esta página.</p></section>
+<p>Si esta política se actualiza, la nueva versión se publica en esta página.</p>
+<p class="other"><a href="lisans.html#es">Contrato de licencia</a></p></section>
 <section id="it" lang="it"><h1>Universe Remote Desktop — Informativa sulla privacy</h1>
-<p>Ultimo aggiornamento: 1º dicembre 2026
+<p>Ultimo aggiornamento: 6 dicembre 2026
 Titolare del trattamento e contatto: Evren Can İNANMAZ (Saros Software), Turchia — <a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a></p>
 <p><em>Questa è una traduzione dell'originale in turco. In caso di differenze di significato prevale il testo turco.</em></p>
 <p>Universe Remote Desktop ("l'app") ti permette di controllare il tuo computer dal tuo telefono. Questa informativa spiega quali informazioni tratta l'app e in che modo.</p>
@@ -332,11 +320,12 @@ Titolare del trattamento e contatto: Evren Can İNANMAZ (Saros Software), Turchi
 <h2>Trasferimento all'estero</h2>
 <p>Il programma non trasferisce i tuoi dati all'estero né ad alcun server di terze parti: la connessione avviene direttamente tra i tuoi dispositivi. (Le informazioni di download e installazione gestite da Microsoft Store sono di responsabilità di Microsoft, come indicato sopra.)</p>
 <h2>I tuoi diritti e titolare del trattamento</h2>
-<p>Titolare del trattamento: Evren Can İNANMAZ (Saros Software), Turchia (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). Per esercitare i tuoi diritti ai sensi dell'articolo 11 della Legge turca n. 6698 sulla protezione dei dati personali e, se ti trovi nell'Unione europea, del Regolamento generale sulla protezione dei dati (GDPR) (accesso, rettifica, cancellazione, opposizione, ecc.), scrivi a questo indirizzo. I dati sui tuoi dispositivi li controlli direttamente tu. Puoi inoltre presentare reclamo all'Autorità turca per la protezione dei dati personali o all'autorità di protezione dei dati del tuo paese.</p>
+<p>Titolare del trattamento: Evren Can İNANMAZ (Saros Software), Turchia (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). Per esercitare i tuoi diritti ai sensi dell'articolo 11 della Legge turca n. 6698 sulla protezione dei dati personali e, se ti trovi nell'Unione europea, del Regolamento generale sulla protezione dei dati (GDPR) (accesso, rettifica, cancellazione, opposizione, ecc.), scrivi a questo indirizzo. I dati sui tuoi dispositivi li controlli direttamente tu. Puoi inoltre presentare reclamo all'Autorità turca per la protezione dei dati personali o all'autorità di protezione dei dati del tuo paese (in Italia, il Garante per la protezione dei dati personali).</p>
 <h2>Modifiche</h2>
-<p>Se questa informativa viene aggiornata, la nuova versione è pubblicata in questa pagina.</p></section>
+<p>Se questa informativa viene aggiornata, la nuova versione è pubblicata in questa pagina.</p>
+<p class="other"><a href="lisans.html#it">Contratto di licenza</a></p></section>
 <section id="ru" lang="ru"><h1>Universe Remote Desktop — Политика конфиденциальности</h1>
-<p>Последнее обновление: 1 декабря 2026 г.
+<p>Последнее обновление: 6 декабря 2026 г.
 Оператор данных и контакт: Evren Can İNANMAZ (Saros Software), Турция — <a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a></p>
 <p><em>Это перевод оригинала на турецком языке. При расхождении смысла преимущество имеет турецкий текст.</em></p>
 <p>Universe Remote Desktop («приложение») позволяет управлять своим компьютером со своего телефона. В этой политике описано, какие сведения обрабатывает приложение и каким образом.</p>
@@ -380,9 +369,10 @@ Titolare del trattamento e contatto: Evren Can İNANMAZ (Saros Software), Turchi
 <h2>Трансграничная передача</h2>
 <p>Программа не передаёт ваши данные за границу или на какие-либо сторонние серверы: соединение устанавливается напрямую между вашими устройствами. (Сведения о загрузке и установке, которые обрабатывает Microsoft Store, находятся в зоне ответственности Microsoft, как указано выше.)</p>
 <h2>Ваши права и оператор данных</h2>
-<p>Оператор данных: Evren Can İNANMAZ (Saros Software), Турция (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). Чтобы воспользоваться правами по статье 11 Закона Турции № 6698 о защите персональных данных и, если вы находитесь в Европейском союзе, по Общему регламенту по защите данных (GDPR) (доступ, исправление, удаление, возражение и т. д.), напишите на этот адрес. Данные на своих устройствах вы контролируете сами. Вы также можете подать жалобу в Управление по защите персональных данных Турции или в орган по защите данных вашей страны.</p>
+<p>Оператор данных: Evren Can İNANMAZ (Saros Software), Турция (<a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a>). Чтобы воспользоваться правами по статье 11 Закона Турции № 6698 о защите персональных данных и, если вы находитесь в Европейском союзе, по Общему регламенту по защите данных (GDPR) (доступ, исправление, удаление, возражение и т. д.), напишите на этот адрес. Данные на своих устройствах вы контролируете сами. Вы также можете подать жалобу в Управление по защите персональных данных Турции или в орган по защите данных вашей страны (в Российской Федерации — в Роскомнадзор).</p>
 <h2>Изменения</h2>
-<p>При обновлении этой политики новая версия публикуется на этой странице.</p></section>
+<p>При обновлении этой политики новая версия публикуется на этой странице.</p>
+<p class="other"><a href="lisans.html#ru">Лицензионное соглашение</a></p></section>
 </main>
 <footer>© 2026 Evren Can İNANMAZ (Saros Software) · <a href="mailto:sarossoftware@outlook.com">sarossoftware@outlook.com</a></footer>
 </body>
